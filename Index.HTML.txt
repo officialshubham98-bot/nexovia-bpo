@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexovia BPO & AI Solutions</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+<h1>Nexovia BPO & AI Solutions</h1>
+<p>Scale your business with our human + AI-powered services</p>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<h2>Empowering Your Business Growth</h2>
+<p>We combine expert BPO services with AI-driven solutions to boost efficiency, reduce costs, and help your business scale faster.</p>
+<img src="images/hero.jpg" alt="Business Growth">
+</section>
+
+<!-- Services Section -->
+<section class="services">
+<h2>Our Services</h2>
+<div class="container flex">
+<div class="card">
+<i class="fa-solid fa-headset"></i>
+<h3>Customer Support</h3>
+<p>24/7 professional support to ensure your customers are always satisfied.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-phone-volume"></i>
+<h3>Telecalling & Lead Generation</h3>
+<p>High-quality leads through intelligent calling strategies and personalized outreach.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-file-lines"></i>
+<h3>Back-office Operations</h3>
+<p>Streamlined operations, data entry, and administrative support to save your time.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-robot"></i>
+<h3>AI Integration</h3>
+<p>Smart AI tools to assist agents, predict trends, and automate repetitive tasks.</p>
+</div>
+</div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits">
+<h2>Why Choose Us</h2>
+<div class="container flex">
+<div class="card">
+<i class="fa-solid fa-user-tie"></i>
+<h3>Expert Team</h3>
+<p>Skilled professionals with years of BPO experience at your service.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-brain"></i>
+<h3>AI Support</h3>
+<p>Use of modern AI tools to increase efficiency and decision-making.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-chart-line"></i>
+<h3>Business Growth</h3>
+<p>We help you scale by improving customer satisfaction and streamlining operations.</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-comments"></i>
+<h3>Seamless Communication</h3>
+<p>Multiple channels including chat, email, and WhatsApp for instant client support.</p>
+</div>
+</div>
+</section>
+
+<!-- Quick Connect -->
+<section class="quick-connect">
+<i class="fa-solid fa-user-headset"></i>
+<h2>Quick Connect With Our Experts</h2>
+<p>Talk to our professional team and discover how we can help your business grow today.</p>
+<button onclick="window.location.href='https://wa.me/9199702735250?text=Hi%20I%20want%20to%20connect%20with%20an%20expert'">Connect Now</button>
+</section>
+
+<!-- Careers Section -->
+<section class="careers">
+<h2>Join Our Team</h2>
+<form name="career" method="POST" data-netlify="true" enctype="multipart/form-data">
+<input type="hidden" name="form-name" value="career">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="tel" name="mobile" placeholder="Mobile Number" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="about" placeholder="Brief About Yourself" required></textarea>
+<label>Upload Resume</label>
+<input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+<button>Apply Now</button>
+</form>
+</section>
+
+<!-- Contact Section -->
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Innov8 Q Parc, Plot No. Gen-4/1, Floor 13, Building Q2, GA Thane, Thane Mumbai - 400701<br>
+Phone: +91 99702735250 | Email: officialsubham98@gmail.com<br>
+Hours: Mon - Sat (10 AM - 6:30 PM)</p>
+
+<iframe src="https://www.google.com/maps?q=Innov8%20Q%20Parc%20Thane&output=embed"
+width="100%" height="300" style="border-radius:12px;margin-top:20px"></iframe>
+<div style="text-align:center;margin-top:15px">
+<a href="https://maps.app.goo.gl/AX5PuPtLu7D9oEh49" target="_blank">Get Directions</a>
+</div>
+
+<form name="contact" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="contact">
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="phone" placeholder="Phone" required>
+<textarea name="message" placeholder="Your Requirement" required></textarea>
+<button>Submit</button>
+</form>
+</section>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/9199702735250?text=Hi%20I%20am%20interested%20in%20your%20BPO%20services" class="whatsapp">💬</a>
+
+</body>
+</html>

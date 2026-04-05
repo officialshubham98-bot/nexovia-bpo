@@ -1,0 +1,32 @@
+/* General Styles */
+body{margin:0;font-family:'Roboto',sans-serif;background:#f9f9f9;color:#333}
+header{background:#0a2540;color:#fff;padding:50px 20px;text-align:center;background-size:cover;background-position:center}
+header h1{margin:0;font-size:3em;letter-spacing:1px;color:#fff;text-shadow:1px 1px 5px rgba(0,0,0,0.7)}
+header p{font-size:1.3em;color:#fff;text-shadow:1px 1px 5px rgba(0,0,0,0.7)}
+
+section{padding:80px 20px}
+h2{text-align:center;font-size:2em;margin-bottom:30px;color:#0a2540}
+p{text-align:center;font-size:1.1em;line-height:1.6;max-width:800px;margin:0 auto 20px auto}
+.container{max-width:1200px;margin:0 auto}
+.flex{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{background:#fff;padding:30px;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,0.1);transition:transform 0.4s ease;text-align:center}
+.card:hover{transform:translateY(-10px)}
+.card i{font-size:2em;color:#0073e6;margin-bottom:10px}
+button{background:#0073e6;color:#fff;padding:12px 25px;border:none;border-radius:6px;cursor:pointer;transition:0.3s}
+button:hover{background:#005bb5}
+input,textarea{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:6px;font-size:1em}
+
+/* Sections Animations */
+.fade-in{opacity:0;animation:fadeIn 1s forwards;margin-bottom:20px}
+@keyframes fadeIn{to{opacity:1}}
+
+/* WhatsApp Button */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:18px;border-radius:50%;text-decoration:none;font-size:22px;box-shadow:0 5px 15px rgba(0,0,0,0.2);z-index:1000}
+
+/* Quick Connect Section */
+.quick-connect{background:#e6f0ff;padding:50px 20px;text-align:center;border-radius:12px;margin:40px 0}
+.quick-connect i{font-size:3em;color:#0073e6;margin-bottom:15px}
+.quick-connect button{margin-top:20px}
+
+/* Responsive */
+@media(max-width:768px){.flex{flex-direction:column}}
